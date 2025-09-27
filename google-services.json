@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "530742688804",
+    "project_id": "murojaah-hisyam",
+    "storage_bucket": "murojaah-hisyam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530742688804:android:da2e9b30a0e0996480acb1",
+        "android_client_info": {
+          "package_name": "com.hixam.mutabaah_izzam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgHsmL_Tf2VJg3zemNP2BdsGai7TganKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
